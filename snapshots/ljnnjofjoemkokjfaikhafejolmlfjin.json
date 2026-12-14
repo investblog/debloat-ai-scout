@@ -1,18 +1,25 @@
 {
 	"id": "ljnnjofjoemkokjfaikhafejolmlfjin",
-	"fetchedAt": "2026-12-07T12:50:49.268Z",
+	"fetchedAt": "2026-12-14T18:44:24.106Z",
 	"name": "AiHide",
-	"version": "1.1.1",
+	"version": "1.1.2",
 	"tokens": [
 		"#B2Jtyd",
 		"#Odp5De",
 		"#center_col",
 		"#dEwkXc",
 		"#m-x-content",
+		"#main",
+		"#rcnt",
+		"#rhs",
+		"#rso",
+		"#search",
 		"[data-aihide-collapsed=\"1\"]",
-		"[data-aihide-kind=\"${options.kind}\"]",
-		"[data-aihide-managed=\"1\"]",
 		"[data-subtree=\"mfc\"]",
-		"[role=\"heading\"]"
+		"[role=\"complementary\"]",
+		"[role=\"heading\"]",
+		"[role=\"main\"]",
+		"[role=\"navigation\"]",
+		"[role=\"region\"]"
 	]
 }
